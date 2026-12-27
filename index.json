@@ -3,11 +3,11 @@
     {
       "binaries": {
         "linux/amd64": {
-          "checksum": "cfa4d567f365447f5fe84e2cd23a33f56720495320b97f77498570dcfa5621da",
+          "checksum": "c7406ffbe8a10800ef5d39159e51a1cf1d5f3624d5e6cb6977e411b2152c8159",
           "url": "https://github.com/gamingeek999/silo-plugin-metadata-soundgasm/releases/download/v0.1.0/silo-plugin-metadata-soundgasm-linux-amd64"
         },
         "linux/arm64": {
-          "checksum": "00d02b428d676db130600a29cee3fb439b202e475724befb6e1a83d44a66b8df",
+          "checksum": "e8878c733ed66dffa7046d9dbb1c299273963a92909920319dfb4f7f915e06f3",
           "url": "https://github.com/gamingeek999/silo-plugin-metadata-soundgasm/releases/download/v0.1.0/silo-plugin-metadata-soundgasm-linux-arm64"
         }
       },
