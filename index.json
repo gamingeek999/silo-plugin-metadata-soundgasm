@@ -1,0 +1,57 @@
+{
+  "plugins": [
+    {
+      "binaries": {
+        "linux/amd64": {
+          "checksum": "cfa4d567f365447f5fe84e2cd23a33f56720495320b97f77498570dcfa5621da",
+          "url": "https://github.com/gamingeek999/silo-plugin-metadata-soundgasm/releases/download/v0.1.0/silo-plugin-metadata-soundgasm-linux-amd64"
+        },
+        "linux/arm64": {
+          "checksum": "00d02b428d676db130600a29cee3fb439b202e475724befb6e1a83d44a66b8df",
+          "url": "https://github.com/gamingeek999/silo-plugin-metadata-soundgasm/releases/download/v0.1.0/silo-plugin-metadata-soundgasm-linux-arm64"
+        }
+      },
+      "manifest": {
+        "capabilities": [
+          {
+            "description": "Description, tags and performer from soundgasm.net, for a performer's folder or a single recording.",
+            "display_name": "Soundgasm Metadata",
+            "id": "soundgasm",
+            "metadata": {
+              "default_enabled": false,
+              "default_priority": {
+                "audiobook": 3
+              }
+            },
+            "type": "metadata_provider.v1"
+          }
+        ],
+        "global_config_schema": [],
+        "plugin_id": "local.soundgasm",
+        "presentation": {
+          "description_markdown": "Description, tags and performer from soundgasm.net, for audiobook libraries. A performer's folder gets a summary of their page; a single file (`performer - Title.m4a`) gets that recording's own description and tags. The site has no pictures or dates.",
+          "display_name": "Soundgasm Metadata",
+          "publisher_name": "gamingeek999",
+          "publisher_url": "https://github.com/gamingeek999",
+          "setup_markdown": "Turn it on in the library's audiobook provider chain. Silo matches an audiobook by itself only when the book has an author; see the README for how to add authors. Otherwise use Match on the item and search for the performer, or paste a soundgasm.net link.",
+          "source_url": "https://github.com/gamingeek999/silo-plugin-metadata-soundgasm",
+          "summary": "Describes Soundgasm performers and recordings in audiobook libraries."
+        },
+        "silo_api_version": "v1",
+        "supported_platforms": [
+          {
+            "arch": "amd64",
+            "os": "linux"
+          },
+          {
+            "arch": "arm64",
+            "os": "linux"
+          }
+        ],
+        "version": "0.1.0"
+      },
+      "repo_url": "https://github.com/gamingeek999/silo-plugin-metadata-soundgasm",
+      "tag": "v0.1.0"
+    }
+  ]
+}

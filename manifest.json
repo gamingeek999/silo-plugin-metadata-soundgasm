@@ -1,0 +1,40 @@
+{
+  "plugin_id": "local.soundgasm",
+  "version": "0.1.0",
+  "checksum": "__CHECKSUM__",
+  "silo_api_version": "v1",
+  "presentation": {
+    "display_name": "Soundgasm Metadata",
+    "summary": "Describes Soundgasm performers and recordings in audiobook libraries.",
+    "description_markdown": "Description, tags and performer from soundgasm.net, for audiobook libraries. A performer's folder gets a summary of their page; a single file (`performer - Title.m4a`) gets that recording's own description and tags. The site has no pictures or dates.",
+    "setup_markdown": "Turn it on in the library's audiobook provider chain. Silo matches an audiobook by itself only when the book has an author; see the README for how to add authors. Otherwise use Match on the item and search for the performer, or paste a soundgasm.net link.",
+    "source_url": "https://github.com/gamingeek999/silo-plugin-metadata-soundgasm",
+    "publisher_name": "gamingeek999",
+    "publisher_url": "https://github.com/gamingeek999"
+  },
+  "supported_platforms": [
+    {
+      "os": "linux",
+      "arch": "amd64"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64"
+    }
+  ],
+  "capabilities": [
+    {
+      "type": "metadata_provider.v1",
+      "id": "soundgasm",
+      "display_name": "Soundgasm Metadata",
+      "description": "Description, tags and performer from soundgasm.net, for a performer's folder or a single recording.",
+      "metadata": {
+        "default_priority": {
+          "audiobook": 3
+        },
+        "default_enabled": false
+      }
+    }
+  ],
+  "global_config_schema": []
+}
